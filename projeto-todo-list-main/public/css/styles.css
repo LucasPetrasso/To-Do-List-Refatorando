@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+
+body {
+    display:flex;
+    justify-content: space-around;
+    margin: 0px;
+    padding: 0 20px;
+    height: 100vh;
+    font-family: "Ubuntu";
+    background-color: #E3E7EE;
+    background-image: url(/public/images/header.png);
+    background-position: top center;
+    background-repeat: no-repeat;
+    color: black;
+}   
+
+.container {
+    margin-top: 230px;
+    flex-grow: 0;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    color: #ffffff;
+    flex-grow: 0;
+   
+}
+
+.dark_mode_toggle {
+    width: 30px;
+    height: 30px;
+    background: url(/public/images/moon.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    flex-grow: 0;
+}
+
+
+input[type=text] {
+    padding: 10px;
+    width: 100%;
+    height: 45px;
+    border: 0;
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    border: solid 1px #D1D5DB;
+    width: 100%;
+    padding: 10px;
+    background-color: #F7F5F5;
+    font-size: 20px;
+
+}
+
+.item_check {
+    margin: 10px;
+}
+
+input[type=checkbox] {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    cursor: pointer;
+}
+
+input[type=checkbox]:before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 0;
+    left: 0;
+    background-color: #D1D5DB;
+}
+
+input[type=checkbox]:checked:before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 0;
+    left: 0;
+    background-color: #1E80EF;
+}
+
+input[type=checkbox]:checked:after {
+    content:"";
+    display: block;
+    position: absolute;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    width: 10px;
+    height: 15px;
+    transform: rotate(45deg);
+    top: 5px;
+    left:10px;
+}
+
+.item-checked {
+    text-decoration: line-through;
+}
+
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border: solid 1px #D1D5DB;
+    background-color: #F7F5F5;
+    padding: 20px 10px;
+    font-size: 14px;
+    gap: 20px;
+}
+
+.footer_links a {
+    justify-content: center;
+    align-items: center;
+    margin: 8px;
+    text-decoration: none;
+    color: black;
+}
+
+.footer_links a:hover {
+    color: #8ac2fe;
+}
+
+.footer a.active {
+    color: #116ACC;
+}
